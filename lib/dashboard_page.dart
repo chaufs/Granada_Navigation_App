@@ -20,7 +20,7 @@ class DashboardPage extends StatelessWidget {
           const Icon(
             Icons.dashboard,
             size: 80,
-            color: Colors.indigo,
+            color: Colors.green,
           ),
           const SizedBox(height: 16),
 

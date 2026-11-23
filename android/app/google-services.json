@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "554776511454",
+    "project_id": "geoffstudentapp",
+    "storage_bucket": "geoffstudentapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:554776511454:android:cd89e83b5f25d14220d34f",
+        "android_client_info": {
+          "package_name": "com.example.granada_navigation_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdq8enqb_2WXVWofewwKo6h2XjLfgtaE8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

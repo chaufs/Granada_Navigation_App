@@ -85,7 +85,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
       appBar: AppBar(
         title: const Text('My Stateful Calculator'),
         centerTitle: true,
-        backgroundColor: Colors.indigo,
+        backgroundColor: Colors.green,
         foregroundColor: Colors.white,
       ),
       body: SingleChildScrollView(
@@ -93,7 +93,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            const Icon(Icons.calculate, size: 64, color: Colors.indigo),
+            const Icon(Icons.calculate, size: 64, color: Colors.green),
             const SizedBox(height: 12),
 
             const Text(
@@ -161,9 +161,9 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
             Container(
               padding: const EdgeInsets.all(24),
               decoration: BoxDecoration(
-                color: Colors.indigo.shade50,
+                color: Colors.green.shade50,
                 borderRadius: BorderRadius.circular(16),
-                border: Border.all(color: Colors.indigo),
+                border: Border.all(color: Colors.green),
               ),
               child: Column(
                 children: [
@@ -180,7 +180,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
                     style: const TextStyle(
                       fontSize: 28,
                       fontWeight: FontWeight.bold,
-                      color: Colors.indigo,
+                      color: Colors.green,
                     ),
                   ),
                 ],

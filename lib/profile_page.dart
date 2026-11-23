@@ -32,7 +32,7 @@ class ProfilePage extends StatelessWidget {
         children: [
           const CircleAvatar(
             radius: 50,
-            backgroundColor: Colors.indigo,
+            backgroundColor: Colors.green,
             child: Icon(
               Icons.person,
               size: 60,
